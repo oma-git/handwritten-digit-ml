@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Data & models (large; others can regenerate via your scripts)
+data/raw/
+data/processed/
+models/*.pt
+
+# Outputs
+predictions.npy
+preditions.npy
+
+# IDE / OS (optional)
+.idea/
+.vscode/
+.DS_Store
